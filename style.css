@@ -1,0 +1,393 @@
+:root{
+    --text-color: ;
+    --link-color: ;
+    --background-color: ;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: var(--background-color);
+    max-width: 1400px;
+    margin: auto;
+    font-family: 'TASA Orbiter';
+}
+
+a{
+    color: black;
+    text-decoration: none;
+}
+
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0px 50px;
+    height: 80px;
+    background-color: black;
+    margin-bottom: 130px;
+}
+
+nav .left a{
+    color: white;
+    font-size: 22px;
+    font-weight: 350;
+    font-family: 'Gasoek One';
+}
+
+nav .right a{
+    color: white;
+    margin: 0px 10px;
+}
+
+nav .right a:hover{
+    color: rgb(222, 222, 222);
+    transition: 1s;
+}
+
+nav .right span{
+    margin-left: 5px;
+}
+
+.hero-section{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0px 50px;
+    margin: 0px 0px 170px 0;
+    margin-top: 80px;
+    gap: 40px;
+}
+
+.hero-section .text{
+    flex: 5;
+}
+
+.hero-section .text h2{
+    font-weight: 400;
+    font-size: 40px;
+    font-family: 'Gasoek One';
+    margin-bottom: 15px;
+}
+
+.hero-section .text .links{
+    margin-top: 35px;
+}
+
+.hero-section .text .links a{
+    display: inline-block;
+    padding: 5px 10px;
+    border: ;
+    border-radius: 5px;
+    margin-right: 10px;
+    margin-bottom: 10px;
+    transition: 1s;
+    color: white;
+    background-color: black;
+}
+
+.hero-section .text .links a:hover{
+    color: black;
+    background-color: white;
+    border: none;
+    box-shadow: 0 0 2px;
+}
+
+.hero-section .headshot{
+    flex: 2;
+    display: flex;
+    justify-content: right;
+}
+
+.hero-section .headshot img{
+    border-radius: 50%;
+    width: 250px;
+}
+
+
+.skills-section{
+    padding: 0 50px;
+    margin-bottom: 170px;
+    margin-top: 120px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: vh;
+}
+
+.skills-section h2{
+    text-align: center;
+    margin-bottom: 60px;
+    font-family: 'Gasoek One';
+    font-weight: 400;
+    font-size: 35px;
+}
+
+.skills-section .text{
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 15px;
+    background-color: black;
+    width: 1300px;
+    height: 55vh;
+    color: white;
+    padding-top: 50px;
+    box-shadow: 0 0 1px;
+}
+
+.skills-section .cells{
+    display: flex;
+    justify-content: right;
+    flex-wrap: wrap;
+    box-shadow: 0 0 0.5px;
+    width: 1300px;
+    height: 61vh;
+    padding: 5px;
+    margin-bottom: 3vh;
+}
+
+.skills-section .cells .cell{
+    display: flex;
+    justify-content: ;
+    align-items: center;
+    gap: 10px;
+    width: 200px;
+    padding:;
+    margin: 10px;
+}
+
+.skills-section .cells a{
+    margin-right: 220px;
+    margin-top: 30px;
+    width: 85px;
+    background-color: black;
+    color: white;
+    padding: 5px;
+    height: 15px;
+    border-radius: 5px;
+    font-size: 13px;
+    text-align: center;
+    transition: 1s;
+}
+
+.skills-section .cells a:hover{
+    background-color: white;
+    color: black;
+    box-shadow: 0 0 1.7px;
+}
+
+
+.testimony-section{
+    padding: 0 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 100px;
+    gap: px;
+}
+
+.testimony-section .images{
+    width: 60%;
+    background-color: white;
+    box-shadow: 0 0 0.5px;
+    height: 63vh;
+}
+
+.testimony-section .images .h2{
+    margin-top: vh;
+    margin-bottom: 3vh;
+    background-color: black;
+    color: white;
+    padding-top: 70px;
+    padding-bottom: 70px;
+    padding-left: 25px;
+    padding-right: 25px;
+}
+
+.testimony-section .images .h2 h2{
+    text-align: center;
+    font-family: 'Gasoek One';
+    font-weight: 400;
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.testimony-section .images .h2 p{
+    text-align: center;
+    font-weight: bold;
+    font-size: small;
+}
+
+.testimony-section .img{
+    display: flex;
+    margin-top: 30px;
+}
+
+.testimony-section .images img{
+    width: 40%;
+    margin-left: vh;
+    border-right: 1.5px solid gray;
+}
+
+.testimony-section .images span{
+    font-size: smaller;
+    margin-top: 30px;
+    margin-left: 15px;
+    font-weight: bold;
+}
+
+.testimony-section .text{
+    font-size: 15px;
+    width: 1100px;
+    height: 40.5vh;
+    padding: 150px 35px 0 35px;
+    background-color: rgb(247, 247, 247);
+    box-shadow: 0 0 0.5px;
+}
+
+.testimony-section .text p:last-child{
+    border-bottom: 2px solid;
+    padding-bottom: 30px;
+}
+
+
+.contact-section{
+    padding: 0 50px;
+    margin-bottom: 100px;
+}
+
+.contact-section h2{
+    font-size: 35px;
+}
+
+.contact-section .group{
+    display: flex;
+    gap: 50px;
+}
+
+.contact-section .group .text{
+    flex: 3;
+    margin-top: 20px;
+}
+
+.contact-section .group form{
+    flex: 3;
+    display: flex;
+    flex-direction: column;
+}
+
+.contact-section .group form input,
+.contact-section .group form textarea{
+    border: 2px solid;
+    background-color: transparent;
+    padding: 10px;
+    margin-bottom: 15px;
+}
+
+.contact-section .group form button{
+    font-size: 16px;
+    color: white;
+    background-color: black;
+    border: none;
+    height: 50px;
+    cursor: pointer;
+    transition: .1s;
+}
+
+
+.footer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+    color: white;
+    padding: 30px;
+    gap: 10px;
+}
+
+.footer p:first-child{
+    border-right: 1px solid;
+    padding-right: 10px;
+}
+
+
+@media (max-width: 600px)  {
+
+    nav{
+        padding: 0 20px;
+    }
+
+    nav .right a{
+        font-size: 22px;
+    }
+
+    nav .right a:last-child{
+        color: black;
+        background-color: transparent;
+        padding: 0;
+    }
+
+    nav .right a span{
+        display: none;
+    }
+
+
+    .hero-section{
+        padding: 0 20px;
+    }
+
+    .hero-section .text h2{
+        font-size: 30px;
+    }
+
+    .skills-section{
+        padding: 0 20px;
+    }
+
+    .skills-section .cells .cell span{
+        font-size: 16px;
+    }
+
+
+    .testimony-section {
+        padding: 0 20px;
+    }
+
+
+    .contact-section{
+        padding: 0 20px;
+    }
+}
+
+@media (max-width:850px) {
+    .hero-section .text h2{
+        font-size: 35px;
+    }
+}
+
+@media (max-width:740px) {
+    .hero-section{
+        flex-direction: column-reverse;
+    }
+
+    .hero-section .headshot img{
+        width: 200px;
+    }
+
+
+    .testimony-section{
+        text-align: center;
+    }
+
+    .testimony-section .group{
+        flex-direction: column;
+    }
+
+
+    .contact-section .group{
+        flex-direction: column;
+    }
+}
